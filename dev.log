@@ -1,0 +1,14 @@
+
+> react-monorepo@1.0.0 dev
+> turbo run dev --parallel
+
+turbo 2.5.8
+
+• Packages in scope: functions, web
+• Running dev in 2 packages
+• Remote caching disabled
+web:dev: cache bypass, force executing f1eebce956b24b69
+web:dev:
+web:dev: > web@0.1.0 dev
+web:dev: > next dev
+web:dev:
