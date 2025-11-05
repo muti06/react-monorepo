@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "source": "apps/functions",
+    "runtime": "nodejs20",
+    "region": "europe-west3"
+  },
+  "firestore": {
+    "rules": "apps/functions/firestore.rules",
+    "indexes": "apps/functions/firestore.indexes.json"
+  },
+  "hosting": {
+    "public": "apps/web/out",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
