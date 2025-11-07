@@ -1,8 +1,30 @@
-import { PrismaClient } from '@prisma/client'
+import { Timestamp } from 'firebase/firestore';
 
-const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient }
-export const prisma = globalForPrisma.prisma ?? new PrismaClient()
+export interface Employee {
+  id: string;
+  username: string;
+  role: 'admin' | 'employee';
+  doorIds: string[];
+}
 
-if (process.env.NODE_ENV !== 'production') {
-  globalForPrisma.prisma = prisma
+export interface Door {
+  id: string;
+  name: string;
+  location: string;
+}
+
+export interface TimeEntry {
+  id: string;
+  employeeId: string;
+  doorId: string;
+  entryTime: Timestamp;
+  exitTime?: Timestamp;
+}
+
+export interface AccessLog {
+  id: string;
+  employeeId: string;
+  doorId: string;
+  timestamp: Timestamp;
+  accessGranted: boolean;
 }
