@@ -14,7 +14,8 @@
     "dev": "turbo run dev --parallel",
     "build": "turbo run build",
     "lint": "turbo run lint",
-    "test": "echo \"ok\""
+    "test": "echo \"ok\"",
+    "seed": "ts-node scripts/seed.ts"
   },
   "keywords": [],
   "author": "",
@@ -23,13 +24,11 @@
   "devDependencies": {
     "@types/node": "^24.9.1",
     "eslint": "^9.38.0",
+    "firebase-admin": "^13.6.0",
     "prettier": "^3.6.2",
-    "prisma": "^6.17.1",
     "tailwindcss-animate": "^1.0.7",
+    "ts-node": "^10.9.2",
     "turbo": "^2.5.8",
     "typescript": "^5.9.3"
-  },
-  "dependencies": {
-    "@prisma/client": "^6.17.1"
   }
 }

@@ -1,6 +1,5 @@
-﻿node_modules
-.next
-.turbo
-.DS_Store
-.env
-.env.local
+# dependencies
+node_modules
+
+# credentials
+serviceAccountKey.json
